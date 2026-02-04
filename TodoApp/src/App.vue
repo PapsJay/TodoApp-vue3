@@ -1,10 +1,9 @@
-<script setup lang="ts">
-import { ref } from "vue";
-const message = ref("Hello Vue 3 + Typescript");
+<script lang="ts" setup>
+import TutsTwo from "./components/tutsTwo.vue";
 </script>
 
 <template>
-  <h1>{{ message }}</h1>
+  <TutsTwo />
 </template>
 
-<style scoped></style>
+<style lang="postcss" scoped></style>

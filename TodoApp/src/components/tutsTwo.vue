@@ -1,12 +1,16 @@
 <script lang="ts" setup>
 import { ref, reactive } from "vue";
 
+// reactive state
 const counter = ref(0);
+
+//
 const task = reactive({
   title: "",
   completed: false,
 });
 
+// function for incrementing the counter
 const increment = () => counter.value++;
 </script>
 
