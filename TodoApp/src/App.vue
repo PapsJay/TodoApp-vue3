@@ -1,9 +1,11 @@
 <script lang="ts" setup>
-import TutsTwo from "./components/tutsTwo.vue";
+import Tutsthree from "./components/tutsthree.vue";
+// import TutsTwo from "./components/tutsTwo.vue";
 </script>
 
 <template>
-  <TutsTwo />
+  <!-- <TutsTwo /> -->
+  <Tutsthree />
 </template>
 
 <style lang="postcss" scoped></style>
