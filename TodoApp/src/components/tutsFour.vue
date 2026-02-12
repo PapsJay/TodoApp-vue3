@@ -1,7 +1,18 @@
 <script lang="ts" setup>
 // Import Vue's reactive reference function for creating reactive variables
-import { ref } from "vue";
+import { ref, computed } from "vue";
 
+const currentFilter = ref<"all" | "active" | "completed">("all");
+const filteredTasks = computed(() => {
+  switch (currentFilter.value) {
+    case "active":
+      return tasks.value.filter((t) => !t.completed);
+    case "completed":
+      return tasks.value.filter((t) => t.completed);
+    default:
+      return tasks.value;
+  }
+});
 // TypeScript interface defining the structure of a Task object
 interface Task {
   id: number; // Unique identifier for the task
